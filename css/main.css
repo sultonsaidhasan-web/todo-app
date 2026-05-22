@@ -1,0 +1,121 @@
+body {
+    background: #f4f7fb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    transition: 0.3s;
+}
+
+.todo-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 500px;
+    transition: 0.3s;
+}
+
+.js-form {
+    gap: 10px;
+}
+
+.js-input {
+    height: 50px;
+    border-radius: 12px;
+    border: 2px solid #dbe3ec;
+    transition: 0.3s;
+}
+
+.js-input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.2);
+}
+
+.js-button {
+    border-radius: 12px;
+    padding: 0 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.js-button:hover {
+    transform: scale(1.05);
+}
+
+.js-list {
+    margin-top: 25px;
+    padding: 0;
+}
+
+.js-list li {
+    list-style: none;
+    background: #f8f9fa;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+.js-list li:hover {
+    background: #e9f2ff;
+    transform: translateY(-2px);
+}
+
+.left-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.theme-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #0d6efd;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-btn:hover {
+    transform: scale(1.05);
+}
+
+/* DARK MODE */
+
+.dark {
+    background: #121212;
+}
+
+.dark .todo-box {
+    background: #1f1f1f;
+    color: white;
+}
+
+.dark .js-list li {
+    background: #2a2a2a;
+    color: white;
+}
+
+.dark .js-list li:hover {
+    background: #3a3a3a;
+}
+
+.dark .js-input {
+    background: #2a2a2a;
+    color: white;
+    border: 2px solid #555;
+}
+
+.dark .js-input::placeholder {
+    color: #ccc;
+}
